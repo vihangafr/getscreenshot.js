@@ -1,0 +1,38 @@
+{
+  "name": "getscreenshot.js",
+  "version": "5.0.0",
+  "description": "Website screenshot getter. (No api key, No limit, 100% free)",
+  "main": "index.js",
+  "types": "index.d.ts",
+  "files": [
+    "index.js",
+    "index.d.ts",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "node test.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/vihangafr/getscreenshot.js.git"
+  },
+  "keywords": [
+    "screenshot",
+    "screenshot api",
+    "get screenshot",
+    "website screenshot",
+    "ss",
+    "web",
+    "screenshot scraper"
+  ],
+  "author": "Vihanga <contact.vihangax@gmail.com> (https://vihangayt.com)",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/vihangafr/getscreenshot.js/issues"
+  },
+  "homepage": "https://github.com/vihangafr/getscreenshot.js#readme"
+}
